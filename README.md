@@ -33,7 +33,7 @@ NextGen AI Career Navigator is a final-year engineering project designed to brid
 | Name | Role |
 |---|---|
 | Jyotshna Valla | Team Member |
-| Harshitha S | Team Member |
+| [Harshitha S](https://github.com/harshitha-S-ISE) | Team Member |
 | Manasa V | Team Member |
 
 ## Institution
@@ -59,4 +59,5 @@ The legacy trained ML model is not included in this repository.
 - Automated career roadmaps
 - Advanced interview evaluation
 - Cloud deployment
+
 
