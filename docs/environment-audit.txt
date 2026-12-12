@@ -1,0 +1,210 @@
+===== PYTHON VERSION =====
+Python 3.13.11
+ -V:3.13 *        Python 3.13 (64-bit)
+
+===== PIP VERSION =====
+pip 25.3 from C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pip (python 3.13)
+
+===== EXISTING DEPENDENCIES =====
+numpy
+pandas
+streamlit
+streamlit_option_menu
+streamlit_extras
+PyPDF2
+langchain
+langchain-openai
+langchain-community
+tiktoken
+faiss-cpu
+selenium==4.27.1
+webdriver-manager==4.0.2
+xgboost==2.1.0
+scikit-learn==1.5.0
+spacy==3.8.0
+joblib==1.4.0
+plotly==5.23.0
+===== SOURCE FILES =====
+Folder PATH listing
+Volume serial number is 6268-2C0F
+C:\USERS\DELL\CAREERTWIN-WORKSPACE\CAREERTWIN_AI\SRC
+    fit_classifier.py
+    learning_resources.py
+    llm_enhancer.py
+    ner_skill_extractor.py
+    parsing.py
+    project_ideas.py
+    skills.py
+    
+No subfolders exist 
+
+
+===== MODEL FILES =====
+Folder PATH listing
+Volume serial number is 6268-2C0F
+C:\USERS\DELL\CAREERTWIN-WORKSPACE\CAREERTWIN_AI\MODELS
+¦   ml_pipeline_xgboost_20250619_172840.pkl
+¦   production_predictor.py
+¦   
++---AirAwareIndia
+
+===== REPOSITORY STRUCTURES =====
+
+C:\Users\DELL\CareerTwin-Workspace\CareerTwin_AI>(
+echo. 
+ echo ===== ResuMate =====  
+ dir "..\references\ResuMate" /b 
+) 
+
+===== ResuMate =====
+.env.example
+.gitignore
+api.py
+app.py
+Dockerfile
+evaluate.py
+gold.json
+LICENSE
+make_gold.py
+README.md
+requirements.txt
+ResuMate_Architecutre.png
+rparser
+tests
+train_ner.py
+
+C:\Users\DELL\CareerTwin-Workspace\CareerTwin_AI>(
+echo. 
+ echo ===== DeepInterview =====  
+ dir "..\references\DeepInterview" /b 
+) 
+
+===== DeepInterview =====
+.dockerignore
+.editorconfig
+.env.example
+.github
+.gitignore
+.npmrc
+.nvmrc
+apps
+assets
+avatars.manifest.json
+CHANGELOG.md
+CITATION.cff
+cli
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+docker-compose.yml
+docs
+LICENSE
+NOTICE
+package.json
+packages
+packaging
+pnpm-lock.yaml
+pnpm-workspace.yaml
+README.md
+README.vi.md
+scripts
+SECURITY.md
+services
+skills
+supabase
+tests
+tsconfig.base.json
+turbo.json
+vercel.json
+
+C:\Users\DELL\CareerTwin-Workspace\CareerTwin_AI>(
+echo. 
+ echo ===== InterviewOS =====  
+ dir "..\references\InterviewOS" /b 
+) 
+
+===== InterviewOS =====
+.github
+.gitignore
+AGENTS.md
+apps
+ARCHITECTURE.md
+CLAUDE.md
+CONTRIBUTING.md
+data
+docs
+examples
+IMPLEMENTATION_PLAN.md
+interview-os.mcp.example.json
+interview-os.runtimes.example.json
+LICENSE
+package.json
+packages
+packs
+playwright.config.ts
+playwright.live.config.ts
+plugins
+pnpm-lock.yaml
+pnpm-workspace.yaml
+README.md
+tests
+tsconfig.base.json
+vitest.config.ts
+
+C:\Users\DELL\CareerTwin-Workspace\CareerTwin_AI>(
+echo. 
+ echo ===== aptitude-test-platform-public =====  
+ dir "..\references\aptitude-test-platform-public" /b 
+) 
+
+===== aptitude-test-platform-public =====
+.gitignore
+app
+dataset
+parse_and_generate.py
+question_bank.json
+README.md
+TestPlatform.jsx
+
+C:\Users\DELL\CareerTwin-Workspace\CareerTwin_AI>(
+echo. 
+ echo ===== judge0 =====  
+ dir "..\references\judge0" /b 
+) 
+
+===== judge0 =====
+.dockerignore
+.github
+.gitignore
+.rspec
+.rubocop.yml
+agricius
+app
+bin
+CHANGELOG.md
+CODE_OF_CONDUCT.md
+config
+config.ru
+cron
+db
+docker-compose.dev.yml
+docker-compose.yml
+docker-entrypoint.sh
+Dockerfile
+docs
+Gemfile
+Gemfile.lock
+judge0.conf
+lib
+LICENSE
+log
+PRIVACY_POLICY.md
+public
+Rakefile
+README.md
+scripts
+SECURITY.md
+spec
+SPONSORSHIP.md
+TELEMETRY.md
+tmp
+vendor

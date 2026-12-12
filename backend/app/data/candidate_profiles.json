@@ -1,0 +1,37 @@
+{
+  "demo-user": {
+    "name": "Education: B.Tech Computer Science",
+    "email": null,
+    "phone": null,
+    "skills": [
+      "python",
+      "react",
+      "sql",
+      "fastapi",
+      "docker",
+      "machine learning",
+      "data analysis"
+    ],
+    "education": [
+      "B.Tech Computer"
+    ],
+    "experience_years": 1.0,
+    "projects": [
+      "Project: Built a recommendation dashboard using Python and React"
+    ],
+    "certifications": [],
+    "target_roles": [
+      "Software Engineer",
+      "Data Analyst",
+      "Frontend Developer"
+    ],
+    "preferred_locations": [
+      "Bengaluru",
+      "Remote"
+    ],
+    "summary": "Python, React, SQL, FastAPI, Docker, Machine Learning, data analysis\r\nEducation: B.Tech Computer Science\r\nExperience: 1 year in full stack development\r\nProject: Built a recommendation dashboard using Python and React",
+    "updated_at": "2026-11-17T03:54:16.968200+00:00",
+    "source_file": "resume.txt",
+    "uploaded_at": "2026-11-17T03:54:16.968211+00:00"
+  }
+}
